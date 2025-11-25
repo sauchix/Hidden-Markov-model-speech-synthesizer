@@ -29,7 +29,7 @@ for file in development_files:
     base = os.path.basename(file).replace(".mp3", "_mfcc.csv")
     output_file = os.path.join(dev_save_path, base)
 
-    np.savetxt(output_file, dev_mfcc)
+    np.savetxt(output_file, dev_mfcc, delimiter=',')
     print(f"Saved Development MFCC coefficient to {output_file}")
   
 
@@ -45,7 +45,7 @@ for file in evaluation_files:
     base = os.path.basename(file).replace(".mp3", "_mfcc.csv")
     output_file = os.path.join(eval_save_path, base)
 
-    np.savetxt(output_file, eval_mfcc)
+    np.savetxt(output_file, eval_mfcc, delimiter=',')
     print(f"Saved Evaluation MFCC coefficient to {output_file}")
 
 
