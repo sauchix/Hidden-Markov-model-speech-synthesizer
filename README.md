@@ -1,4 +1,4 @@
-# 📘 README - Task 2: HMM Initialization & Task 3 Instructions
+# README - Task 2: HMM Initialization & Task 3 Instructions
 
 This folder contains all scripts, data files, and outputs produced for **Task 2 : HMM Model Initialization** of the EEEM030 Speech Recognition Group Coursework.  
 These outputs form the starting point for **Task 3: HMM Training & Decoding**.
@@ -153,31 +153,8 @@ for f in dev_files:
 
 ---
 
-## 🧠 2.3 What Task-3 Must Implement
 
-- Forward algorithm (α)  
-- Backward algorithm (β)  
-- State occupation γ  
-- Transition ξ  
-- Re-estimation of means, variances, transitions  
-- Apply variance flooring  
-- Iterate for 15 epochs  
-- Save model each epoch (`epoch_01.npz`, …)
-
----
-
-## 🎤 2.4 Viterbi Decoding
-
-After training:
-
-1. Compute Viterbi score for each model  
-2. Pick highest-scoring model → recognized word  
-3. Measure accuracy  
-4. Build confusion matrix  
-
----
-
-## 📦 3. Folder Structure for GitHub
+## 3. Folder Structure for GitHub
 
 ```
 task-2/
@@ -191,7 +168,3 @@ task-2/
 ```
 
 ---
-
-## 🎉 Task 2 Completed
-
-This folder now provides everything required for Task-3 to begin immediately.
