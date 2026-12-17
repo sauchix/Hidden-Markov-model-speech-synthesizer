@@ -3,7 +3,7 @@
 
 # PDF link to project report:
 
-
+[Hidden Markov Model Speech Classifier (PDF)](Hidden%20Markov%20Model%20Speech%20Classifier.pdf)
 
 
 # README:
